@@ -1,0 +1,87 @@
+2026-05-31 20:07:33,397 - INFO - Ingesting begin_inventory.csv
+2026-05-31 20:07:37,307 - INFO - Ingesting end_inventory.csv
+2026-05-31 20:07:50,944 - INFO - Ingesting purchases.csv
+2026-05-31 20:09:07,550 - INFO - Ingesting purchase_prices.csv
+2026-05-31 20:09:45,047 - INFO - Ingesting sales.csv
+2026-05-31 20:21:36,334 - INFO - Ingesting vendor_invoice.csv
+2026-05-31 20:21:36,817 - INFO - Ingestion Complete
+2026-05-31 20:21:36,824 - INFO - Total Time Taken: 14.07 minutes
+2026-06-09 21:49:20,802 - INFO - ingesting begin_inventory.csv
+2026-06-09 21:49:23,278 - INFO - ingesting end_inventory.csv
+2026-06-09 21:49:29,856 - INFO - ingesting purchases.csv
+2026-06-09 21:50:15,059 - INFO - ingesting purchase_prices.csv
+2026-06-09 21:50:31,626 - INFO - ingesting sales.csv
+2026-06-09 21:57:10,135 - INFO - ingesting begin_inventory.csv
+2026-06-09 21:57:11,712 - INFO - ingesting end_inventory.csv
+2026-06-09 21:57:16,901 - INFO - ingesting purchases.csv
+2026-06-09 21:57:47,716 - INFO - ingesting purchase_prices.csv
+2026-06-09 21:58:02,083 - INFO - ingesting sales.csv
+2026-06-09 22:03:26,147 - INFO - ingesting vendor_invoice.csv
+2026-06-09 22:03:26,545 - INFO - Ingestion Complete
+2026-06-09 22:03:26,545 - INFO - 
+Total Time Taken: 6.2777336160341894 minutes
+2026-06-09 22:03:26,608 - INFO - Creating Vendor Summary Table.....
+2026-06-09 22:04:06,351 - INFO -    VendorNumber                   VendorName  Brand              Description  \
+0          1128  BROWN-FORMAN CORP             1233  Jack Daniels No 7 Black   
+1          4425        MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka   
+2         17035  PERNOD RICARD USA             8068         Absolut 80 Proof   
+3          3960  DIAGEO NORTH AMERICA INC      4261   Capt Morgan Spiced Rum   
+4          3960  DIAGEO NORTH AMERICA INC      3545          Ketel One Vodka   
+
+   PurchasePrice  ActualPrice Volume  TotalPurchaseQuantity  \
+0          26.27        36.99   1750                 145080   
+1          23.19        28.99   1750                 164038   
+2          18.24        24.99   1750                 187407   
+3          16.17        22.99   1750                 201682   
+4          21.89        29.99   1750                 138109   
+
+   TotalPurchaseDollars  TotalSalesQuantity  TotalSalesDollars  \
+0            3811251.60            142049.0         5101919.51   
+1            3804041.22            160247.0         4819073.49   
+2            3418303.68            187140.0         4538120.60   
+3            3261197.94            200412.0         4475972.88   
+4            3023206.01            135838.0         4223107.62   
+
+   TotalSalesPrice  TotalExciseTax  FreightCost  
+0        672819.31       260999.20     68601.68  
+1        561512.37       294438.66    144929.24  
+2        461140.15       343854.07    123780.22  
+3        420050.01       368242.80    257032.07  
+4        545778.28       249587.83    257032.07  
+2026-06-09 22:04:06,376 - INFO - Cleaning Data.....
+2026-06-09 22:04:06,422 - INFO -    VendorNumber                VendorName  Brand              Description  \
+0          1128         BROWN-FORMAN CORP   1233  Jack Daniels No 7 Black   
+1          4425     MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka   
+2         17035         PERNOD RICARD USA   8068         Absolut 80 Proof   
+3          3960  DIAGEO NORTH AMERICA INC   4261   Capt Morgan Spiced Rum   
+4          3960  DIAGEO NORTH AMERICA INC   3545          Ketel One Vodka   
+
+   PurchasePrice  ActualPrice  Volume  TotalPurchaseQuantity  \
+0          26.27        36.99  1750.0                 145080   
+1          23.19        28.99  1750.0                 164038   
+2          18.24        24.99  1750.0                 187407   
+3          16.17        22.99  1750.0                 201682   
+4          21.89        29.99  1750.0                 138109   
+
+   TotalPurchaseDollars  TotalSalesQuantity  TotalSalesDollars  \
+0            3811251.60            142049.0         5101919.51   
+1            3804041.22            160247.0         4819073.49   
+2            3418303.68            187140.0         4538120.60   
+3            3261197.94            200412.0         4475972.88   
+4            3023206.01            135838.0         4223107.62   
+
+   TotalSalesPrice  TotalExciseTax  FreightCost  GrossProfit  ProfitMargin  \
+0        672819.31       260999.20     68601.68   1290667.91     25.297693   
+1        561512.37       294438.66    144929.24   1015032.27     21.062810   
+2        461140.15       343854.07    123780.22   1119816.92     24.675786   
+3        420050.01       368242.80    257032.07   1214774.94     27.139908   
+4        545778.28       249587.83    257032.07   1199901.61     28.412764   
+
+   StockTurnover  SalesToPurchaseRatio  
+0       0.979108              1.338647  
+1       0.976890              1.266830  
+2       0.998575              1.327594  
+3       0.993703              1.372493  
+4       0.983556              1.396897  
+2026-06-09 22:04:06,429 - INFO - Ingesting Data.....
+2026-06-09 22:04:06,570 - INFO - Completed Successfully
